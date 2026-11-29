@@ -1,0 +1,19 @@
+DEVIL REFERENCE SOURCES
+
+The six compact devil textures were generated with foreground segmentation,
+silhouette repair, edge extraction, recoloring, and resizing from public-domain
+works hosted by Wikimedia Commons. The game models add original 3D geometry,
+lighting, depth, horns, wings, tails, limbs, and procedural walking animation.
+
+1. Christian iconography, Vol. 2, Fig. 183 (1891), public domain
+   https://commons.wikimedia.org/wiki/File:Christian_iconography_-_or,_The_history_of_Christian_art_in_the_Middle_Ages_Vol._2_Fig._183.png
+2. Figure d'un demon, Louis Le Breton (1863), public domain
+   https://commons.wikimedia.org/wiki/File:Figure_d%E2%80%99un_d%C3%A9mon.png
+3. Mephistopheles flying over Wittenberg, Eugene Delacroix (1828), public domain
+   https://commons.wikimedia.org/wiki/File:Mephistopheles2.jpg
+4. Lewis Morrison as Mephistopheles (circa 1885-1906), public domain in the US
+   https://commons.wikimedia.org/wiki/File:Lewis-Morrison-Mephistopheles.jpg
+5. Corti Satan engraving (1862), public domain
+   https://commons.wikimedia.org/wiki/File:Corti_Satan_(engraving).jpg
+6. Daemon, anonymous 13th-century manuscript, public domain
+   https://commons.wikimedia.org/wiki/File:Daemon.jpg
